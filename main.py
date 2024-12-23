@@ -3,6 +3,8 @@ Ridham Patel
 22002171310092
 21/12/24
 """
+import utils.transport
+import utils.session
 from src.firewall import load_rules, validate_with_route_table
 
 def test_firewall():
